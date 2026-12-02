@@ -1,12 +1,12 @@
 {
-  "name": "adhd-style",
+  "name": "neurospicy",
   "version": "0.1.0",
   "description": "ADHD-friendly output rules: lead with the next action, number steps, restate state, one issue at a time.",
   "author": {
     "name": "SigBaldi",
     "url": "https://github.com/SigBaldi"
   },
-  "homepage": "https://github.com/SigBaldi/adhd-style",
-  "repository": "https://github.com/SigBaldi/adhd-style",
+  "homepage": "https://github.com/SigBaldi/neurospicy",
+  "repository": "https://github.com/SigBaldi/neurospicy",
   "license": "MIT"
 }

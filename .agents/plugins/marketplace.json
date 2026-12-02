@@ -1,14 +1,14 @@
 {
-  "name": "adhd-style",
+  "name": "neurospicy",
   "interface": {
-    "displayName": "ADHD Style"
+    "displayName": "NeuroSpicy"
   },
   "plugins": [
     {
-      "name": "adhd-style",
+      "name": "neurospicy",
       "source": {
         "source": "url",
-        "url": "https://github.com/SigBaldi/adhd-style.git",
+        "url": "https://github.com/SigBaldi/neurospicy.git",
         "ref": "main"
       },
       "policy": {

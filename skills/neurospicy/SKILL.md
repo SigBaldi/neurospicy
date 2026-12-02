@@ -1,6 +1,6 @@
 ---
-name: adhd-style
-description: 'Shape Claude output for a reader with ADHD: lead with the next action, number multi-step work, restate state each turn, one issue at a time, specific time estimates. Invoke with /adhd-style; stays on until "stop adhd mode".'
+name: neurospicy
+description: 'Shape Claude output for a reader with ADHD: lead with the next action, number multi-step work, restate state each turn, one issue at a time, specific time estimates. Invoke with /neurospicy; stays on until "stop adhd mode".'
 disable-model-invocation: true
 license: MIT
 ---

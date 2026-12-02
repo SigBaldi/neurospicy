@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/logo.png" alt="A brain with a red chili pepper for a cerebellum" width="160" />
 </p>
-<h1 align="center">adhd-style</h1>
+<h1 align="center">NeuroSpicy</h1>
 <p align="center">
   <strong>Output rules that make coding-agent replies easy to act on for a reader with ADHD.</strong><br />
   Next action first. Numbered steps. No filler. About 450 tokens.
@@ -48,17 +48,17 @@ Two ways to use it. Pick per tool.
 Plugin:
 
 ```sh
-claude plugin marketplace add SigBaldi/adhd-style
-claude plugin install adhd-style@adhd-style
+claude plugin marketplace add SigBaldi/neurospicy
+claude plugin install neurospicy@neurospicy
 ```
 
-Then type `/adhd-style:adhd-style`. To remove it: `claude plugin uninstall adhd-style`.
+Then type `/neurospicy:neurospicy`. To remove it: `claude plugin uninstall neurospicy`.
 
 Always on:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/SigBaldi/adhd-style/main/adhd-style.md -o ~/.claude/adhd-style.md
-echo '@adhd-style.md' >> ~/.claude/CLAUDE.md
+curl -fsSL https://raw.githubusercontent.com/SigBaldi/neurospicy/main/neurospicy.md -o ~/.claude/neurospicy.md
+echo '@neurospicy.md' >> ~/.claude/CLAUDE.md
 ```
 
 ### Codex
@@ -66,22 +66,22 @@ echo '@adhd-style.md' >> ~/.claude/CLAUDE.md
 Plugin:
 
 ```sh
-codex plugin marketplace add SigBaldi/adhd-style --ref main
-codex plugin add adhd-style@adhd-style
+codex plugin marketplace add SigBaldi/neurospicy --ref main
+codex plugin add neurospicy@neurospicy
 ```
 
-Then use `$adhd-style`. To remove it: `codex plugin remove adhd-style`.
+Then use `$neurospicy`. To remove it: `codex plugin remove neurospicy`.
 
 Always on:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/SigBaldi/adhd-style/main/adhd-style.md >> ~/.codex/AGENTS.md
+curl -fsSL https://raw.githubusercontent.com/SigBaldi/neurospicy/main/neurospicy.md >> ~/.codex/AGENTS.md
 ```
 
 ### Any other agent
 
 The rules are one plain Markdown file with no tool-specific syntax. Append
-[`adhd-style.md`](adhd-style.md) to whatever instructions file your agent reads:
+[`neurospicy.md`](neurospicy.md) to whatever instructions file your agent reads:
 
 | Agent | File |
 | --- | --- |
@@ -95,8 +95,8 @@ Say "stop adhd mode" or "normal mode". The agent confirms in one line and goes b
 
 ## Layout
 
-- `adhd-style.md`: the rules, as plain Markdown. This is the source of truth.
-- `skills/adhd-style/SKILL.md`: the same rules with skill frontmatter. Keep the two bodies in sync.
+- `neurospicy.md`: the rules, as plain Markdown. This is the source of truth.
+- `skills/neurospicy/SKILL.md`: the same rules with skill frontmatter. Keep the two bodies in sync.
 - `.claude-plugin/`, `.codex-plugin/`, `.agents/plugins/`: manifests that make the repo installable as a plugin.
 - `assets/logo.png`: the logo.
 

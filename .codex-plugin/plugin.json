@@ -1,26 +1,26 @@
 {
-  "name": "adhd-style",
+  "name": "neurospicy",
   "version": "0.1.0",
   "description": "ADHD-friendly output rules for Codex: action first, numbered steps, one issue at a time, visible progress.",
   "author": {
     "name": "SigBaldi",
     "url": "https://github.com/SigBaldi"
   },
-  "homepage": "https://github.com/SigBaldi/adhd-style",
-  "repository": "https://github.com/SigBaldi/adhd-style",
+  "homepage": "https://github.com/SigBaldi/neurospicy",
+  "repository": "https://github.com/SigBaldi/neurospicy",
   "license": "MIT",
   "keywords": ["adhd", "output-style", "productivity", "skills", "codex"],
   "skills": "./skills/",
   "interface": {
-    "displayName": "ADHD Style",
+    "displayName": "NeuroSpicy",
     "shortDescription": "Action-first output for ADHD readers",
     "longDescription": "Shape Codex responses for an ADHD reader: lead with the next action, number multi-step work, restate state each turn, one issue at a time, and show what now works.",
     "developerName": "SigBaldi",
     "category": "Productivity",
     "capabilities": ["Instructions"],
-    "websiteURL": "https://github.com/SigBaldi/adhd-style",
+    "websiteURL": "https://github.com/SigBaldi/neurospicy",
     "defaultPrompt": [
-      "Use adhd-style for this task.",
+      "Use neurospicy for this task.",
       "Make this answer action-first and easy to execute."
     ],
     "composerIcon": "./assets/logo.png",
