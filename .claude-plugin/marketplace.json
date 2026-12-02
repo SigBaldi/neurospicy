@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "adhd-style",
+  "description": "ADHD-friendly output rules for coding agents.",
+  "owner": {
+    "name": "SigBaldi"
+  },
+  "plugins": [
+    {
+      "name": "adhd-style",
+      "description": "Action-first, numbered steps, no filler. Run /adhd-style.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

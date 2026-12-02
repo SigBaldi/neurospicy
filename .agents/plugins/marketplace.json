@@ -1,0 +1,21 @@
+{
+  "name": "adhd-style",
+  "interface": {
+    "displayName": "ADHD Style"
+  },
+  "plugins": [
+    {
+      "name": "adhd-style",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/SigBaldi/adhd-style.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
