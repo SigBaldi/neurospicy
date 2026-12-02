@@ -4,7 +4,7 @@
 <h1 align="center">NeuroSpicy</h1>
 <p align="center">
   <strong>Output rules that make coding-agent replies easy to act on for neurodivergent readers.</strong><br />
-  Next action first. Numbered steps. No filler. About 450 tokens.
+  Next action first. Numbered steps. No filler. About 500 tokens.
 </p>
 
 ## What changes
@@ -52,13 +52,13 @@ claude plugin marketplace add SigBaldi/neurospicy
 claude plugin install neurospicy@neurospicy
 ```
 
-Then type `/neurospicy:neurospicy`. To remove it: `claude plugin uninstall neurospicy`.
+Then type `/neurospicy:neurospicy`. To remove it: `claude plugin uninstall neurospicy` then `claude plugin marketplace remove neurospicy`.
 
 Always on:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/SigBaldi/neurospicy/main/neurospicy.md -o ~/.claude/neurospicy.md
-echo '@neurospicy.md' >> ~/.claude/CLAUDE.md
+printf '\n@neurospicy.md\n' >> ~/.claude/CLAUDE.md
 ```
 
 ### Codex
@@ -70,12 +70,13 @@ codex plugin marketplace add SigBaldi/neurospicy --ref main
 codex plugin add neurospicy@neurospicy
 ```
 
-Then use `$neurospicy`. To remove it: `codex plugin remove neurospicy`.
+Then use `$neurospicy`. To remove it: `codex plugin remove neurospicy` then `codex plugin marketplace remove neurospicy`.
 
 Always on:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/SigBaldi/neurospicy/main/neurospicy.md >> ~/.codex/AGENTS.md
+mkdir -p ~/.codex
+{ echo; curl -fsSL https://raw.githubusercontent.com/SigBaldi/neurospicy/main/neurospicy.md; } >> ~/.codex/AGENTS.md
 ```
 
 ### Any other agent
@@ -103,7 +104,7 @@ Say "no spice" or "normal mode". The agent confirms in one line and goes back to
 ## Credit
 
 Derived from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss (MIT). This version drops the
-rationale, the Bad/Good examples and the pre-send checklist (about 1,700 tokens down to about 450), and keeps the rules.
+rationale, the Bad/Good examples and the pre-send checklist (about 1,700 tokens down to about 500), and keeps the rules.
 The list rule follows the current upstream wording, which keeps relevant items instead of dropping them.
 
 ## License
