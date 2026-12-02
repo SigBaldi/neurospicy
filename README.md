@@ -36,7 +36,7 @@ Type `/adhd-style` in a session. It stays on until you say "stop adhd mode" or "
 
 ## Credit
 
-Derived from the MIT-licensed `i-have-adhd` skill. The original source and author are not recorded here yet.
+Derived from [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss (MIT). The list rule follows the current upstream wording, which keeps relevant items instead of dropping them.
 
 ## License
 
