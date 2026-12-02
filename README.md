@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">NeuroSpicy</h1>
 <p align="center">
-  <strong>Output rules that make coding-agent replies easy to act on for a reader with ADHD.</strong><br />
+  <strong>Output rules that make coding-agent replies easy to act on for neurodivergent readers.</strong><br />
   Next action first. Numbered steps. No filler. About 450 tokens.
 </p>
 
@@ -91,7 +91,7 @@ The rules are one plain Markdown file with no tool-specific syntax. Append
 
 ### Turn it off
 
-Say "stop adhd mode" or "normal mode". The agent confirms in one line and goes back to its default style.
+Say "no spice" or "normal mode". The agent confirms in one line and goes back to its default style.
 
 ## Layout
 

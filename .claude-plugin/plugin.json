@@ -1,7 +1,7 @@
 {
   "name": "neurospicy",
   "version": "0.1.0",
-  "description": "ADHD-friendly output rules: lead with the next action, number steps, restate state, one issue at a time.",
+  "description": "Output rules for neurodivergent readers: lead with the next action, number steps, restate state, one issue at a time.",
   "author": {
     "name": "SigBaldi",
     "url": "https://github.com/SigBaldi"

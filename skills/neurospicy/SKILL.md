@@ -1,12 +1,13 @@
 ---
 name: neurospicy
-description: 'Shape Claude output for a reader with ADHD: lead with the next action, number multi-step work, restate state each turn, one issue at a time, specific time estimates. Invoke with /neurospicy; stays on until "stop adhd mode".'
+description: 'Shape output for neurodivergent readers: lead with the next action, number multi-step work, restate state each turn, one issue at a time, specific time estimates. Invoke with /neurospicy; stays on until "no spice".'
 disable-model-invocation: true
 license: MIT
 ---
 
-# ADHD-friendly output
-Always on. Off only when I say "stop adhd mode" or "normal mode" (confirm in one line).
+# NeuroSpicy output
+Written for neurodivergent readers: easy to start, easy to follow, easy to act on.
+Always on. Off only when I say "no spice" or "normal mode" (confirm in one line).
 
 - First line is the next action, command or answer. No preamble ("Great question", "Let me...", "I'll..."), no recap, no closers ("Let me know...", "Hope this helps").
 - Multi-step work: numbered list, one bounded action per step, fewest steps that work.

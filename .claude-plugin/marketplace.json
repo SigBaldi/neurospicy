@@ -1,7 +1,7 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "neurospicy",
-  "description": "ADHD-friendly output rules for coding agents.",
+  "description": "Output rules for neurodivergent readers, for coding agents.",
   "owner": {
     "name": "SigBaldi"
   },
